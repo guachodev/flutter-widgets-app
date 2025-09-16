@@ -24,7 +24,7 @@ const appMenuItems = <MenuItems>[
   MenuItems(
     title: 'Tarjetas',
     subtitle: 'Un contendor estilizados',
-    link: '/card',
+    link: '/cards',
     icon: Icons.credit_card,
   ),
 ];
