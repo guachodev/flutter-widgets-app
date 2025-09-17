@@ -46,10 +46,10 @@ const appMenuItems = <MenuItems>[
     icon: Icons.check_box_outline_blank_rounded,
   ),
   MenuItems(
-    title: 'Ui Controls + Tiles',
+    title: 'UI Controls + Tiles',
     subtitle: 'Una serie de controles de flutter',
-    link: '/cards',
-    icon: Icons.credit_card,
+    link: '/ui-controls',
+    icon: Icons.car_rental_outlined,
   ),
   MenuItems(
     title: 'Introducción a la aplicación',
