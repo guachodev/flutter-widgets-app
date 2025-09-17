@@ -54,8 +54,8 @@ const appMenuItems = <MenuItems>[
   MenuItems(
     title: 'Introducción a la aplicación',
     subtitle: 'Pequeño tutorial introductorio',
-    link: '/cards',
-    icon: Icons.credit_card,
+    link: '/tutorial',
+    icon: Icons.accessibility_rounded,
   ),
   MenuItems(
     title: 'InfiniteScroll y Pull',
