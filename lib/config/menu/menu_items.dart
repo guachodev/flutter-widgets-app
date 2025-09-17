@@ -27,4 +27,40 @@ const appMenuItems = <MenuItems>[
     link: '/cards',
     icon: Icons.credit_card,
   ),
+  MenuItems(
+    title: 'Progress Indicators',
+    subtitle: 'Generales y controlados',
+    link: '/progress',
+    icon: Icons.refresh_rounded,
+  ),
+  MenuItems(
+    title: 'Snackbars y diálogos',
+    subtitle: 'Indicadores en pantalla',
+    link: '/cards',
+    icon: Icons.credit_card,
+  ),
+  MenuItems(
+    title: 'Animated container',
+    subtitle: 'Stateful widget animado',
+    link: '/cards',
+    icon: Icons.credit_card,
+  ),
+  MenuItems(
+    title: 'Ui Controls + Tiles',
+    subtitle: 'Una serie de controles de flutter',
+    link: '/cards',
+    icon: Icons.credit_card,
+  ),
+  MenuItems(
+    title: 'Introducción a la aplicación',
+    subtitle: 'Pequeño tutorial introductorio',
+    link: '/cards',
+    icon: Icons.credit_card,
+  ),
+  MenuItems(
+    title: 'InfiniteScroll y Pull',
+    subtitle: 'Listas infinitas y pull to refresh',
+    link: '/cards',
+    icon: Icons.credit_card,
+  ),
 ];
