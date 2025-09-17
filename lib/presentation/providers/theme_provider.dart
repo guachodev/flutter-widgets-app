@@ -2,13 +2,31 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:widgets_app/config/theme/app_theme.dart';
 
-
 // Listado de colores inmutable
 
 final colorListProvider = Provider((ref) => colorList);
 
 // Un simple booleano
-final isDarkModeProvider = StateProvider<bool>((ref) => false);
+//final isDarkModeProvider = StateProvider<bool>((ref) => false);
 
 // Un simple int
-final selectedColorProvider = StateProvider<int>((ref) => 0);
+//final selectedColorProvider = StateProvider<int>((ref) => 0);
+
+// Un objetode tipoAppTheme (custom)
+final themeNotifierProvider = StateNotifierProvider<ThemeNotifier, AppTheme>(
+  (ref) => ThemeNotifier(),
+);
+
+//Controller o Notifier
+class ThemeNotifier extends StateNotifier<AppTheme> {
+  // STATE = Estado = new AppTheme()
+  ThemeNotifier() : super(AppTheme());
+
+  void toggleDarkMode() {
+    state = state.copyWith(isDarkmode: !state.isDarkmode);
+  }
+
+  void changeColorIndex(int colorIndex){
+    state = state.copyWith(selectedColor: colorIndex);
+  }
+}
