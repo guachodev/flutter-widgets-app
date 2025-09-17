@@ -42,8 +42,8 @@ const appMenuItems = <MenuItems>[
   MenuItems(
     title: 'Animated container',
     subtitle: 'Stateful widget animado',
-    link: '/cards',
-    icon: Icons.credit_card,
+    link: '/animated',
+    icon: Icons.check_box_outline_blank_rounded,
   ),
   MenuItems(
     title: 'Ui Controls + Tiles',
