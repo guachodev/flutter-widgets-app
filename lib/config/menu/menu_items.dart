@@ -60,7 +60,7 @@ const appMenuItems = <MenuItems>[
   MenuItems(
     title: 'InfiniteScroll y Pull',
     subtitle: 'Listas infinitas y pull to refresh',
-    link: '/cards',
-    icon: Icons.credit_card,
+    link: '/infinite',
+    icon: Icons.list_alt_rounded,
   ),
 ];
