@@ -36,8 +36,8 @@ const appMenuItems = <MenuItems>[
   MenuItems(
     title: 'Snackbars y diálogos',
     subtitle: 'Indicadores en pantalla',
-    link: '/cards',
-    icon: Icons.credit_card,
+    link: '/snackbars',
+    icon: Icons.info_outline,
   ),
   MenuItems(
     title: 'Animated container',
